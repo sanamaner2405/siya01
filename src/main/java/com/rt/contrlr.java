@@ -12,7 +12,7 @@ public class contrlr {
 
     @GetMapping("/Hellow")
     public String sayHello() {
-        return "Hello, Spring Boot is working!";
+        return "Hello, ";
     }
     
    
