@@ -1,0 +1,20 @@
+package com.rt;
+
+import org.springframework.web.bind.annotation.GetMapping;
+
+import org.springframework.web.bind.annotation.RestController;
+
+
+@RestController
+public class contrlr {
+	
+	
+
+    @GetMapping("/Hellow")
+    public String sayHello() {
+        return "Hello, Spring Boot is working!";
+    }
+    
+   
+}
+
